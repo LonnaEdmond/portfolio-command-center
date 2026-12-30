@@ -1,20 +1,19 @@
-# Field Operations Scorecard
+# Operations dashboard
 
-**[Live demo →](https://portfolio-command-center-orpin.vercel.app/)** · part of [lonnaedmond.com](https://lonnaedmond.com)
+[Explore the dashboard](https://portfolio-command-center-orpin.vercel.app/) · [Read the case study](https://www.lonnaedmond.com/work/operations-dashboard) · [Lonna Edmond, PMP](https://www.lonnaedmond.com/)
 
-An operations dashboard that scores every active job on health so the worst problems surface first. Built for the question leadership actually asks: *"how are the jobs doing?"* — answered at a glance instead of in a meeting.
+Our VP used to spend 30 minutes a day on a status call. I built a dashboard that brought together **681 field reports across 47 jobs**. Leadership could check progress, compare estimates with actuals and follow up on missing reports. Removing that call saved about **120 meeting hours a year**.
 
-## What it does
+## Try the demo
 
-- Rules-based health scoring across every active job: margin trend, schedule position, field-report freshness, AR aging
-- Exception-first layout — at-risk jobs surface before healthy ones
-- Persona walkthroughs (Ops Lead / CFO / Executive) showing the reasoning behind the design
-- Fleet, compliance, sales pipeline, and weekly scorecard views in one place
+1. Open **Portfolio** and look for a job that needs attention. Check whether the information behind the flag is current.
+2. Open **Schedule** and **Equipment** to see what is planned and which resources are assigned.
+3. Compare those details with the weekly **Scorecard**. The eight views also include Dashboard, Fleet, Sales and Marketing.
 
-## Stack
+## How the project fits together
 
-React / Next.js, deployed on Vercel. The demo runs on synthetic data; the production version of this architecture runs against a live operational data layer and is private.
+I mapped the reporting workflow, checked the underlying data and tested how the dashboard handled missing or outdated records. A missing field report can change a manager’s decision, so the design makes gaps visible alongside the totals.
 
-## Status
+The public demo uses fictional data. Its layout, styles and interactions are in [index.html](index.html). The repository includes a [Vite development setup](package.json). The company’s operational records are private.
 
-Active development: this project is being upgraded with an AI diagnosis layer — LLM tool-calling against [ai-tooling](https://github.com/LonnaEdmond/ai-tooling) (an MCP server with 31 typed tool contracts), with structured diagnosis outputs and an evaluation suite. Follow the build in `BUILDLOG.md` as it lands.
+[Python implementation](https://github.com/LonnaEdmond/portfolio-python/tree/main/command-center) · [Automated reporting](https://github.com/LonnaEdmond/newsletter-portfolio) · [AI data validation](https://github.com/LonnaEdmond/ai-tooling)
