@@ -2,7 +2,9 @@
 
 [Explore the dashboard](https://portfolio-command-center-orpin.vercel.app/) · [Read the case study](https://www.lonnaedmond.com/work/operations-dashboard) · [Lonna Edmond, PMP](https://www.lonnaedmond.com/)
 
-Our VP used to spend 30 minutes a day on a status call. I built a dashboard that brought together **681 field reports across 47 jobs**. Leadership could check progress, compare estimates with actuals and follow up on missing reports. Removing that call saved about **120 meeting hours a year**.
+Our leadership team used to spend 30 minutes a day on a status call. I built a dashboard that brought together **681 field reports across 47 jobs**. Leadership could check progress, compare estimates with actuals and follow up on missing reports. Removing that call saved about **120 meeting hours a year**.
+
+I built this with AI-assisted coding.
 
 ## Try the demo
 
